@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }}</title>
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Google+Sans+Flex:opsz,wght@1..144,1..1000&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- endFonts -->
+    <link rel="stylesheet" href="/assets/css/blog/read-blog.css">
+    <link rel="stylesheet" href="/assets/css/misc/navbar.css">
+    <link rel="stylesheet" href="/assets/css/misc/footer.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+    {% include navbar.html %}
+    <section class="main_containt">
+        <div class="left_containt">
+            <section class="banner_post">
+                <img src="{{ page.thumbnail }}">
+                <div class="title_post">
+                    <span>
+                        <i class="ri-alarm-line"></i> {{ page.date | date: "%-d %B %Y" }}
+                    </span>
+                    <div class="profile_author">
+                        <img src="{{ page.author-profile-uri }}">
+                        <span>
+                            Writen By, {{ page.author }}
+                        </span>
+                    </div>
+                    <h1>
+                        {{ page.title }}
+                    </h1>
+                </div>
+            </section>
+            <section class="inside_containt">
+                {{ content }}
+            </section>
+        </div>
+        <div class="right_containt">
+            <section class="inside_right">
+                <div class="contact_us-right">
+                    <span>
+                        We secure your Business
+                    </span>
+                    <h1>
+                        grow safely with us
+                    </h1>
+                    <a href="#">
+                        Call rStrike <i class="ri-chat-3-line"></i>
+                    </a>
+                    <div class="follow-us">
+                        <a href="https://x.com/rstrikesecurity">
+                            <i class="ri-twitter-x-line"></i>
+                        </a>
+                        <a href="">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="https://mastodon.social/@rstrikesec">
+                            <i class="ri-mastodon-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="blog_lists">
+                    <h1>
+                        Recent Posts
+                    </h1>
+                    <div id="list_posts">
+                        {% for post in site.posts limit:4 %}
+                        <a href="{{ post.url }}" id="post_cards">
+                            <img src="{{ post.thumbnail }}">
+                            <h1>
+                                {{ post.title }}
+                            </h1>
+                        </a>
+                        {% endfor %}
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+</body>
+</html>

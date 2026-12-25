@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }}</title>
+
+    <!-- css -->
+     <link rel="stylesheet" href="/assets/css/hero/hero.css">
+     <link rel="stylesheet" href="/assets/css/misc/footer.css">
+     <link rel="stylesheet" href="/assets/css/misc/navbar.css">
+    <!-- endCss -->
+
+    <!-- googleFonts -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- endGoogleFonts -->
+
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+
+</head>
+<body>
+{% include navbar.html %}
+    <section class="rstrike-body">
+        <div class="banner">
+            <div class="inside_banner">
+                <section class="hero_highlight">
+                    <h1>
+                        <b>rStrike</b> Security
+                    </h1>
+                    <br>
+                    <p>
+                        We made things for Industry with our service
+                    </p>
+                    <br>
+                    <a href="#">Learn More About SSI service <i class="ri-arrow-right-line"></i></a>
+                </section>
+            </div>
+        </div>
+        <div class="second_containt">
+            <section class="containt-2">
+                <div class="navigation">
+                    <h1>The Latest</h1>
+                    <a href="#">
+                        Explore all resources
+                    </a>
+                </div>
+                <div class="resources">
+                    <ul>
+                        {% for post in site.posts limit:4 %}
+                        <li class="card">
+                                <div class="post-title">
+                                    <h1>
+                                        {{ post.title }}
+                                    </h1>
+                                    <a href="{{ post.url }}">
+                                        <i class="ri-arrow-right-line"></i>
+                                    </a>
+                                </div>
+                            <img src="{{ post.thumbnail }}">
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+            </section>
+        </div>
+        <section class="containt-3">
+            <div class="inside-containt-3">
+                <div class="text_containt-3">
+                    <h1>
+                        rStrike <b>SSI: Security System Integration service</b>
+                    </h1>
+                    <hr/>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni minima est quaerat recusandae voluptates.<br>Nihil, nam illo. Minus sint cumque quia! Assumenda obcaecati ratione nemo numquam suscipit ipsa deserunt laborum.
+                    </p>
+                    <br>
+                    <a href="#">
+                        Call rStrike!
+                    </a>
+                </div>
+                <div class="timeline-grid">
+                    <div class="node top">
+                        <img src="/assets/graphics/brands/kaspersky.svg">
+                    </div>
+                    <div class="node top">
+                        <img src="/assets/graphics/brands/ESET_logo.svg">
+                    </div>
+                    <div class="node top">
+                        <img src="/assets/graphics/brands/Elastic Search.svg">
+                    </div>
+
+                    <div class="axis" aria-hidden="true">
+                        <div class="axis-logo">
+                            <img src="/assets/graphics/hero/rstrike-logo-transparent.svg">
+                        </div>
+                    </div>
+
+                    <div class="node bottom">
+                        <img src="/assets/graphics/brands/bitdefender.svg">
+                    </div>
+                    <div class="node bottom">
+                        <img src="/assets/graphics/brands/opensearch_mark_default.svg">
+                    </div>
+                    <div class="node bottom">
+                        <img src="/assets/graphics/brands/Wazuh-orig.png">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="containt-4">
+            <div class="head-containt-4">
+                <h1>
+                    Get Benefit From Bundled Package!
+                </h1>
+                <h2>
+                    Launch promo is underway - <b>Don't be Late</b>
+                </h2>
+            </div>
+            <ul class="list-variant">
+                <div class="card_variant">
+                    <h2>
+                        Individual
+                    </h2>
+                    <h1>
+                        Home
+                    </h1>
+                    <hr/>
+                    <h3>
+                        Suites for Individual<br>& family
+                    </h3>
+                    <div class="call_rstrike">
+                        <a href="#">
+                            Call rStrike <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </div>
+                    <hr/>
+                    <li id="featured">
+                        4 devices covered
+                    </li>
+                    <li id="featured-off">
+                        3 Month support
+                    </li>
+                    <li id="featured-off">
+                        3 Month Consult
+                    </li>
+                </div>
+                <div class="card_variant">
+                    <h2>
+                        Small Business
+                    </h2>
+                    <h1>
+                        Small Business
+                    </h1>
+                    <h3>
+                        Suites for Small Business with minimal Work Computers
+                    </h3>
+                    <div class="call_rstrike">
+                        <a href="#">
+                            Call rStrike <i class="ri-arrow-right-line"></i>
+                        </a>
+                        <a href="#" id="launch_promo">
+                            Launch Promo
+                        </a>
+                    </div>
+                    <li id="featured">
+                        5 Devices covered
+                    </li>
+                    <li id="featured">
+                        Up to 10 Devices
+                    </li>
+                    <li id="featured">
+                        3 Month Maintenance support
+                    </li>
+                    <li id="featured">
+                        3 Month Consult
+                    </li>
+                    <li id="featured">
+                        10% Discount
+                    </li>
+                </div>
+                <div class="card_variant">
+                    <h2>
+                        Medium Business
+                    </h2>
+                    <h1>
+                        Medium Business
+                    </h1>
+                    <h3>
+                        Suites for Medium Business -<br>Has a lot Computers & Server
+                    </h3>
+                    <div class="call_rstrike">
+                        <a href="#">
+                            Call rStrike <i class="ri-arrow-right-line"></i>
+                        </a>
+                        <a href="#" id="launch_promo">
+                            Launch Promo
+                        </a>
+                    </div>
+                    <li id="featured">
+                        20 Devices covered
+                    </li>
+                    <li id="featured">
+                        Up to 25 Devices
+                    </li>
+                    <li id="featured">
+                        3 Month Maintenance support
+                    </li>
+                    <li id="featured">
+                        3 Month Consult
+                    </li>
+                    <li id="featured">
+                        10% Discount
+                    </li>
+                </div>
+            </ul>
+        </section>
+    </section>
+</body>
+{% include footer.html %}
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }}</title>
+    <meta name="description" content="{{ page.description }}">
+
+    <link rel="stylesheet" href="/assets/css/blog/blog_bridge.css">
+    <link rel="stylesheet" href="/assets/css/misc/navbar.css">
+    <link rel="stylesheet" href="/assets/css/misc/footer.css">
+
+    <!-- googleFonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link
+  href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>
+    <!-- end_google_fonts -->
+</head>
+<body>
+    {% include navbar.html %}
+    <section class="main_containt">
+        <div class="banner_blog">
+            <h1>
+                Explore Our Posts
+            </h1>
+        </div>
+        <section class="in_scope_blog">
+            <ul class="in_scope_posts">
+                {% for post in site.posts %}
+                <li class="posts_cards">
+                    <img src="{{ post.thumbnail }}">
+                    <div class="title_meta">
+                        <span>
+                           <i class="ri-calendar-2-line"></i> {{ post.date | date: "%-d %B %Y" }}
+                        </span>
+                        <h1>
+                            {{ post.title }}
+                        </h1>
+                        <p>
+                            {{ post.description }}
+                        </p>
+                        <a href="{{ post.url }}">
+                            read this post <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </div>
+                </li>
+                {% endfor %}
+            </ul>
+        </section>
+    </section>
+    <div class="call_rstrike">
+        Call rStrike
+    </div>
+</body>
+{% include footer.html %}
+</html>
