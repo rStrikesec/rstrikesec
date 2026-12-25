@@ -702,7 +702,6 @@ body {
         padding: 24px 0;
     }
 
-    /* Garis horizontal utama */
     .axis {
         position: relative;
         grid-column: 1 / -1;
@@ -713,13 +712,12 @@ body {
 
     .axis::before {
         content: "";
-        width: calc(100% + 55px); /* sedikit menjorok ke kiri & kanan seperti gambar */
+        width: calc(100% + 55px);
         margin-left: -70px;
         height: var(--line-width);
         background: var(--line-color);
     }
 
-/* Kotak rounded */
     .node {
         position: relative;   
         width: var(--card-size);
